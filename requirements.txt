@@ -1,0 +1,14 @@
+# Transcritor de Entrevistas — Dependências
+# Instale com: pip install -r requirements.txt
+
+# Transcrição de áudio (instala também torch automaticamente)
+openai-whisper>=20231117
+
+# Processamento de tensores (necessário para o Whisper)
+# Se tiver GPU NVIDIA: pip install torch --index-url https://download.pytorch.org/whl/cu118
+torch>=2.0.0
+
+# ffmpeg é necessário para leitura de áudio — instalar separadamente:
+# Windows: winget install ffmpeg  ou  choco install ffmpeg
+# Mac:     brew install ffmpeg
+# Linux:   sudo apt install ffmpeg

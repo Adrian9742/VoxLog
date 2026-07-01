@@ -1,0 +1,18 @@
+# Dados de pacientes — NUNCA versionar
+audio/
+output/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Modelos baixados pelo Whisper (ficam em ~/.cache)
+*.pt
+
+# OS
+.DS_Store
+Thumbs.db
